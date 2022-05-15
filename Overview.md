@@ -1,0 +1,5 @@
+Welcome to the Music-App-Sangeet wiki!
+Sangeet is a proprietary audio streaming and media services provider founded in the year 2022 by Satyen Jaiswal, Shanelle, Ishika Mangla, and kirandeep Kaur. It is one of the largest music streaming service providers. Sangeet is listed (through a Luxembourg City-domiciled holding company, Sangeet Technology S.A.[1]) on the New York Stock Exchange.
+
+Sangeet offers digital copyright-restricted recorded music and podcasts, including more than 82 million songs, from record labels and media companies. As a freemium service, basic features are free with advertisements and limited control, while additional features, such as offline listening and commercial-free listening, are offered via paid subscriptions. Sangeet is currently available in 180+ countries. Users can search for music based on artist, album, or genre, and can create, edit, and share playlists.
+![image](https://user-images.githubusercontent.com/94286765/168463105-75478ee7-29ab-42f0-9ee2-908b4af9f1bb.png)
